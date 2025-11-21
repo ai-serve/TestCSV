@@ -12,6 +12,8 @@
 Bash run `python script.py --help` to see the help message.
 Bash run `python script.py --files example1.csv example2.csv --report performance` for default behavior.
 
+Bash run `pytest --cov` to run all tests with coverage statistics reported to console output.
+
 ## Command options
 
 1. Multiple .csv files (all will be merged into one) for the `-f` / `--files` option.
