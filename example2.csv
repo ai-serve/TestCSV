@@ -1,0 +1,15 @@
+name,position,completed_tasks,performance,skills,team,experience_years
+Alex Christensøn,Backend Developer,45,4.082,"Python, Django, PostgreSQL, Docker",API Team,5
+Aneszka Prszerszitsky,Backend Developer,40,4.981,"Python, Django, PostgreSQL, Docker",API Team,4
+Novak Rafailović,Full Stack Developer,40,3.0,"Python, Django, PostgreSQL, Docker",API Team,3
+Maria Älgensdattir,Frontend Developer,36,4.72,"React, TypeScript, Redux, CSS",Web Team,4
+Enya Kozlovskaitė,Frontend Developer,30,4.17,"React, TypeScript, Redux, CSS",Web Team,2
+John Saxøn,Data Scientist,25,4.641,"Python, ML, SQL, Pandas",AI Team,3
+Helmut Fågel,Data Scientist,29,4.406,"Python, ML, SQL, Pandas",AI Team,1
+Axel Danilović,AI Engineer,29,4.406,"Python, ML, SQL, Pandas",AI Team,2
+Anna Leia,DevOps Engineer,52,4.59,"AWS, Kubernetes, Terraform, Ansible",Infrastructure Team,6
+Hans Rasmunsen,DevOps Engineer,50,4.387,"AWS, Kubernetes, Terraform, Ansible",Infrastructure Team,5
+Mike Bröd,QA Engineer,41,4.15,"Selenium, Jest, Cypress, Postman",Testing Team,3
+Mikkel Becker,QA Engineer,20,4.156,"Selenium, Jest, Cypress, Postman",Testing Team,4
+Mira Davidoff,QA Engineer,10,4.351,"Selenium, Jest, Cypress, Postman",Testing Team,1
+Eva Elvenblood,Backend Developer,45,4.19,"Python, Django, PostgreSQL, Docker",API Team,2
